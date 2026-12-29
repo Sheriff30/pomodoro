@@ -1,0 +1,202 @@
+{
+  "app": {
+    "name": "pomodoro",
+    "skip": "Skip to content",
+    "toDark": "Use the dark theme",
+    "other": "العربية",
+    "toLight": "Light"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "notification": "Notification",
+    "page": "Page {page}",
+    "nextPage": "Next page",
+    "previousPage": "Previous page"
+  },
+  "nav": {
+    "main": "Main menu"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "signOut": "Sign out",
+    "guest": "Your account",
+    "visitor": "You’re a guest",
+    "visitorHint": "An account keeps what you make here.",
+    "signedOut": "You’re signed out."
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "badEmail": "Enter a valid email address.",
+    "noPassword": "Enter your password.",
+    "noName": "Enter a name.",
+    "shortPassword": "Use at least {count} characters.",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back. Sign in to continue.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "new": "New here?",
+      "invalid": "The email or password is incorrect.",
+      "failed": "We couldn’t sign you in. Check your connection and try again."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check {email} for a link to confirm your account, then sign in.",
+      "weak": "That password is too easy to guess. Try a longer one.",
+      "failed": "We couldn’t create your account. Check your connection and try again."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account for {email}, a link is on its way.",
+      "failed": "We couldn’t send the link. Check your connection and try again.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password",
+      "failed": "This link has expired or was already used. Ask for a new one.",
+      "again": "Send a new link"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "failed": "That didn’t go through. Try again.",
+  "loadFailed": "We couldn’t open your work. Check your connection.",
+  "tab": "Focus timer",
+  "clock": "The clock",
+  "phases": "What the clock is for",
+  "hours": "{hours} h",
+  "minutes": "{minutes} min",
+  "phase": {
+    "pomodoro": "pomodoro",
+    "short": "short break",
+    "long": "long break"
+  },
+  "begin": "start",
+  "pause": "pause",
+  "restart": "restart",
+  "start": {
+    "pomodoro": "Start the next pomodoro",
+    "short": "Start the short break",
+    "long": "Start the long break"
+  },
+  "over": {
+    "pomodoro": "That pomodoro is done",
+    "short": "The break is over",
+    "long": "The long break is over"
+  },
+  "rounds": "{done} of {of} pomodoros done",
+  "choose": "Choose what to work on",
+  "float": "Keep the clock above other windows",
+  "settings": {
+    "title": "Settings",
+    "time": "Time (minutes)",
+    "font": "Font",
+    "color": "Color",
+    "apply": "Apply",
+    "more": "More minutes: {phase}",
+    "less": "Fewer minutes: {phase}",
+    "wrong": "A length is a whole number of minutes, 1 to {most}."
+  },
+  "fonts": {
+    "sans": "Kumbh Sans",
+    "serif": "Roboto Slab",
+    "mono": "Space Mono"
+  },
+  "colors": {
+    "red": "Red",
+    "cyan": "Cyan",
+    "purple": "Purple"
+  },
+  "switch": {
+    "auto": {
+      "on": "Start the next one by itself",
+      "off": "Wait for me each time",
+      "isOn": "The next one will start by itself.",
+      "isOff": "The next one will wait for you."
+    },
+    "sound": {
+      "on": "Turn the bell on",
+      "off": "Turn the bell off",
+      "isOn": "The bell is on.",
+      "isOff": "The bell is off."
+    },
+    "alerts": {
+      "on": "Notify me when it ends",
+      "off": "Stop notifying me",
+      "isOn": "You’ll be told when it ends, wherever you are.",
+      "isOff": "No more notifications.",
+      "refused": "Your browser is blocking notifications from this page."
+    }
+  },
+  "tasks": {
+    "title": "What to work on",
+    "placeholder": "What are you working on?",
+    "estimate": "How many pomodoros it may take",
+    "fewer": "One fewer",
+    "further": "One more",
+    "add": "Add",
+    "done": "Finish “{task}”",
+    "remove": "Delete “{task}”",
+    "count": "{done} of {of} pomodoros",
+    "empty": "Nothing yet. Add the first thing, and guess how many pomodoros it takes."
+  },
+  "today": {
+    "title": "Today",
+    "count": "No pomodoros yet | 1 pomodoro | {count} pomodoros",
+    "streak": "{count} day in a row | {count} days in a row",
+    "left": "{count} still planned: about {time} | {count} still planned: about {time}",
+    "report": "See the whole week"
+  },
+  "together": {
+    "title": "Focus together",
+    "text": "One clock for everybody in the room. Whoever starts it, starts it for all.",
+    "name": "Your name",
+    "code": "A room’s code, if you have one",
+    "open": "Open a room",
+    "enter": "Go in"
+  },
+  "room": {
+    "title": "Room",
+    "you": "(you)",
+    "quiet": "Not saying",
+    "text": "Anybody here can start, pause or change the clock. Each finished pomodoro counts for everybody.",
+    "copy": "Copy the link",
+    "copied": "The link is copied. Send it to a friend.",
+    "leave": "Leave the room",
+    "missing": "There is no room with this code. Rooms close after two quiet days.",
+    "alone": "Work on your own"
+  },
+  "report": {
+    "title": "Your focus",
+    "before": "The week before",
+    "after": "The week after",
+    "more": "{time} more than the week before.",
+    "less": "{time} less than the week before.",
+    "moreNow": "{time} more than the week before, by this day.",
+    "lessNow": "{time} less than the week before, by this day.",
+    "same": "The same as the week before.",
+    "where": "Where it went",
+    "none": "Without a task",
+    "empty": "No pomodoros this week.",
+    "when": "When you focus",
+    "best": "Most of your focus is between {from} and {to}. Keep that time clear if you can.",
+    "whenLater": "After a dozen pomodoros or so, your best hours will show here.",
+    "over": "Things take {times} times what you plan.",
+    "under": "Things take {times} times what you plan: you finish early.",
+    "exact": "Your plans are about right."
+  }
+}

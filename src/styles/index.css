@@ -1,0 +1,52 @@
+@import '@fontsource-variable/kumbh-sans';
+@import '@fontsource-variable/cairo';
+@import '@fontsource/space-mono/400.css';
+@import '@fontsource/space-mono/700.css';
+@import '@fontsource-variable/roboto-slab';
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@import './palette.css';
+@import './tokens.css';
+@import './accent.css';
+@import './theme.css';
+@import './utilities.css';
+@import './motion.css';
+@import './site.css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-brand-sans: 'Kumbh Sans Variable';
+  --font-brand-arabic: 'Cairo Variable';
+  --font-brand-mono: 'Space Mono';
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-fg;
+  }
+
+  [dir='rtl'] body {
+    line-height: 1.7;
+  }
+}
+
+@theme inline {
+  --font-display: 'Roboto Slab Variable', var(--font-brand-arabic), system-ui, sans-serif;
+}
+
+@theme inline {
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  /* The landing page's own sizes. */
+  --text-5xl: 3.25rem;
+  --text-5xl--line-height: 1.05;
+  --text-6xl: 4rem;
+  --text-6xl--line-height: 1.02;
+  --text-7xl: 5rem;
+  --text-7xl--line-height: 0.98;
+}

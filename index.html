@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A pomodoro clock that knows what the time was for, alone or in a room with friends."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>pomodoro</title>
+    <script>
+      // Before the first paint: the theme and the direction the person chose last time.
+      try {
+        document.documentElement.classList.toggle('dark', true);
+        if (localStorage.getItem('language') === 'ar')
+          Object.assign(document.documentElement, { lang: 'ar', dir: 'rtl' });
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
