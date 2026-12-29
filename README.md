@@ -2,7 +2,7 @@
 
 A pomodoro clock that knows what the time was for, alone or in a room with friends.
 
-**Live:** https://LIVE
+**Live:** https://pomodoro-iota-black-21.vercel.app
 
 ## What it does
 
